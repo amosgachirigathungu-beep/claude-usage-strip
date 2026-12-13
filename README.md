@@ -8,15 +8,6 @@ It refreshes every minute and after each reply, and turns yellow at 75% and red 
 
 ## Install on another Mac
 
-The repository is private, so GitHub must be signed in first:
-
-```bash
-gh auth login
-gh auth setup-git
-```
-
-Then:
-
 ```bash
 claude plugin marketplace add amosgachirigathungu-beep/claude-usage-strip
 claude plugin install plan-usage@my-mods --scope user
