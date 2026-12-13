@@ -1,0 +1,1 @@
+{ "name": "plan-usage", "version": "0.1.0", "description": "Shows your 5-hour and weekly plan usage beside the message box", "types": "./types/index.d.ts" }

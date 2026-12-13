@@ -1,0 +1,7 @@
+{
+  "name": "my-mods",
+  "owner": { "name": "Amos" },
+  "plugins": [
+    { "name": "plan-usage", "source": "./plan-usage", "description": "Shows your 5-hour and weekly plan usage beside the message box" }
+  ]
+}
